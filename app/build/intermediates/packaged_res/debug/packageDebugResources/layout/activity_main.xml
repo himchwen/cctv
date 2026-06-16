@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/background"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="48dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/main_title"
+        android:textColor="@color/primary"
+        android:textSize="64sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="@string/main_subtitle"
+        android:textColor="@color/text_secondary"
+        android:textSize="28sp" />
+
+    <Button
+        android:id="@+id/btnPlay"
+        android:layout_width="320dp"
+        android:layout_height="72dp"
+        android:layout_marginTop="64dp"
+        android:backgroundTint="@color/primary"
+        android:focusable="true"
+        android:focusableInTouchMode="true"
+        android:text="@string/main_title"
+        android:textColor="@color/text_primary"
+        android:textSize="24sp" />
+
+</LinearLayout>

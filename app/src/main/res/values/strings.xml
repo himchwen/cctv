@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">CCTV直播</string>
+    <string name="main_title">CCTV 直播</string>
+    <string name="main_subtitle">正在进入直播…</string>
+    <string name="loading">正在加载直播…</string>
+</resources>

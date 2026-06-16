@@ -1,0 +1,4 @@
+#Sun Jun 14 20:13:55 CST 2026
+base.0=/Users/tsar/Downloads/cctv5-player/app/build/intermediates/dex/release/mergeDexRelease/classes.dex
+path.0=classes.dex
+renamed.0=classes.dex

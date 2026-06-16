@@ -1,0 +1,121 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.cctv.player"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="21"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:4:5-67
+11-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+12-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:5:5-79
+12-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:5:22-76
+13
+14    <uses-feature
+14-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:7:5-9:35
+15        android:name="android.software.leanback"
+15-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:8:9-49
+16        android:required="true" />
+16-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:9:9-32
+17    <uses-feature
+17-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:10:5-12:36
+18        android:name="android.hardware.touchscreen"
+18-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:11:9-52
+19        android:required="false" />
+19-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:12:9-33
+20
+21    <permission
+21-->[androidx.core:core:1.12.0] /Users/tsar/.gradle/caches/8.9/transforms/88c900c4c64762b64be79c4adc9af155/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+22        android:name="com.cctv.player.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+22-->[androidx.core:core:1.12.0] /Users/tsar/.gradle/caches/8.9/transforms/88c900c4c64762b64be79c4adc9af155/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+23        android:protectionLevel="signature" />
+23-->[androidx.core:core:1.12.0] /Users/tsar/.gradle/caches/8.9/transforms/88c900c4c64762b64be79c4adc9af155/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+24
+25    <uses-permission android:name="com.cctv.player.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+25-->[androidx.core:core:1.12.0] /Users/tsar/.gradle/caches/8.9/transforms/88c900c4c64762b64be79c4adc9af155/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+25-->[androidx.core:core:1.12.0] /Users/tsar/.gradle/caches/8.9/transforms/88c900c4c64762b64be79c4adc9af155/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+26
+27    <application
+27-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:14:5-41:19
+28        android:allowBackup="true"
+28-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:15:9-35
+29        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+29-->[androidx.core:core:1.12.0] /Users/tsar/.gradle/caches/8.9/transforms/88c900c4c64762b64be79c4adc9af155/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+30        android:debuggable="true"
+31        android:extractNativeLibs="true"
+32        android:hardwareAccelerated="true"
+32-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:16:9-43
+33        android:icon="@mipmap/ic_launcher"
+33-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:17:9-43
+34        android:label="@string/app_name"
+34-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:18:9-41
+35        android:supportsRtl="true"
+35-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:19:9-35
+36        android:testOnly="true"
+37        android:theme="@style/Theme.CCTV5Player"
+37-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:20:9-49
+38        android:usesCleartextTraffic="true" >
+38-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:21:9-44
+39        <activity
+39-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:23:9-32:20
+40            android:name="com.cctv.player.MainActivity"
+40-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:24:13-41
+41            android:exported="true"
+41-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:25:13-36
+42            android:screenOrientation="landscape" >
+42-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:26:13-50
+43            <intent-filter>
+43-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:27:13-31:29
+44                <action android:name="android.intent.action.MAIN" />
+44-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:28:17-69
+44-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:28:25-66
+45
+46                <category android:name="android.intent.category.LEANBACK_LAUNCHER" />
+46-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:29:17-86
+46-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:29:27-83
+47                <category android:name="android.intent.category.LAUNCHER" />
+47-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:30:17-77
+47-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:30:27-74
+48            </intent-filter>
+49        </activity>
+50        <activity
+50-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:34:9-39:67
+51            android:name="com.cctv.player.PlayerActivity"
+51-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:35:13-43
+52            android:configChanges="orientation|screenSize|keyboardHidden"
+52-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:38:13-74
+53            android:exported="false"
+53-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:36:13-37
+54            android:screenOrientation="landscape"
+54-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:37:13-50
+55            android:theme="@style/Theme.CCTV5Player.Fullscreen" />
+55-->/Users/tsar/Downloads/cctv5-player/app/src/main/AndroidManifest.xml:39:13-64
+56
+57        <provider
+57-->[androidx.emoji2:emoji2:1.2.0] /Users/tsar/.gradle/caches/8.9/transforms/5cc68cce2beabe73634f5181e66cf923/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+58            android:name="androidx.startup.InitializationProvider"
+58-->[androidx.emoji2:emoji2:1.2.0] /Users/tsar/.gradle/caches/8.9/transforms/5cc68cce2beabe73634f5181e66cf923/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+59            android:authorities="com.cctv.player.androidx-startup"
+59-->[androidx.emoji2:emoji2:1.2.0] /Users/tsar/.gradle/caches/8.9/transforms/5cc68cce2beabe73634f5181e66cf923/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+60            android:exported="false" >
+60-->[androidx.emoji2:emoji2:1.2.0] /Users/tsar/.gradle/caches/8.9/transforms/5cc68cce2beabe73634f5181e66cf923/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+61            <meta-data
+61-->[androidx.emoji2:emoji2:1.2.0] /Users/tsar/.gradle/caches/8.9/transforms/5cc68cce2beabe73634f5181e66cf923/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+62                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+62-->[androidx.emoji2:emoji2:1.2.0] /Users/tsar/.gradle/caches/8.9/transforms/5cc68cce2beabe73634f5181e66cf923/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+63                android:value="androidx.startup" />
+63-->[androidx.emoji2:emoji2:1.2.0] /Users/tsar/.gradle/caches/8.9/transforms/5cc68cce2beabe73634f5181e66cf923/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+64            <meta-data
+64-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/tsar/.gradle/caches/8.9/transforms/73e7bcb39d341f220aee986a527648f4/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+65                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+65-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/tsar/.gradle/caches/8.9/transforms/73e7bcb39d341f220aee986a527648f4/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+66                android:value="androidx.startup" />
+66-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/tsar/.gradle/caches/8.9/transforms/73e7bcb39d341f220aee986a527648f4/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+67        </provider>
+68    </application>
+69
+70</manifest>
